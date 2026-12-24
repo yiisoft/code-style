@@ -1,5 +1,9 @@
 # Yii Code Style Change Log
 
+## 1.1.2 under development
+
+- no changes in this release.
+
 ## 1.1.1 December 24, 2026
 
 - Chg #15: Remove `NullToStrictStringFuncCallArgRector` from `SetList::YII_CORE` skip list since it is never
