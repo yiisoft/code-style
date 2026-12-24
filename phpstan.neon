@@ -1,0 +1,7 @@
+parameters:
+    level: max
+    paths:
+        - src
+    phpVersion:
+        min: 70400 # PHP 7.4
+        max: 80699 # PHP 8.6, including all patch releases
