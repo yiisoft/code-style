@@ -4,6 +4,7 @@
 
 - Chg #16: Replace Psalm with PHPStan (@vjik)
 - Chg #16: Change PHP constraint to `^7.4 || 8.0 - 8.6` (@vjik)
+- Enh #16: Raise minimum `rector/rector` version to `^2.9.7` (@vjik)
 - Chg #15: Remove `NullToStrictStringFuncCallArgRector` from `SetList::YII_CORE` skip list since it is never
   registered by Rector (@vjik)
 
