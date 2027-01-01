@@ -1,6 +1,6 @@
 # Yii Code Style Change Log
 
-## 1.1.2 under development
+## 1.2.0 January 01, 2027
 
 - New #17: Add `AddArrowFunctionReturnTypeRector`, `ClosureReturnTypeRector`, and `RemoveUselessParamTagRector` to
   `SetList::YII_CORE` (@vjik)
