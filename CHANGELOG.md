@@ -2,7 +2,9 @@
 
 ## 1.1.2 under development
 
-- no changes in this release.
+- New #17: Add `AddArrowFunctionReturnTypeRector`, `ClosureReturnTypeRector`, and `RemoveUselessParamTagRector` to
+  `SetList::YII_CORE` (@vjik)
+- Enh #17: Raise minimum `rector/rector` version to `^2.9.8` (@vjik)
 
 ## 1.1.1 December 24, 2026
 
