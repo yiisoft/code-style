@@ -2,7 +2,8 @@
 
 ## 1.2.1 under development
 
-- no changes in this release.
+- New #18: Add `PHPUnitSetList::PHPUNIT_NARROW_ASSERTS` and `PHPUnitSetList::PHPUNIT_MOCK_TO_STUB` sets to
+  `SetList::YII_CORE` (@TomasVotruba)
 
 ## 1.2.0 January 01, 2027
 
