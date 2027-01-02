@@ -88,6 +88,9 @@ return RectorConfig::configure()
     ]);
 ```
 
+The set includes PHP upgrade rules. They are limited by the PHP version picked in `rector.php` of the package, e.g.
+`->withPhpSets(php81: true)`, or by the lowest PHP version in its `composer.json`.
+
 ## Documentation
 
 - [Internals](docs/internals.md)
